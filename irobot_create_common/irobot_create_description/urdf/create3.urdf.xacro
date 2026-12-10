@@ -63,7 +63,7 @@
     <visual>
       <origin xyz="0 0 ${body_z_offset + base_link_z_offset}" rpy="0 0 ${pi/2}"/>
       <geometry>
-        <mesh filename="package://irobot_create_description/meshes/body_visual.dae" />
+        <mesh filename="package://irobot_create_description/meshes/body_visual.glb" />
       </geometry>
     </visual>
     <collision name="create3_base_collision">
