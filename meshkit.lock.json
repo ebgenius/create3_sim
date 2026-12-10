@@ -1,0 +1,107 @@
+{
+  "meshes": {
+    "irobot_create_common/irobot_create_description/meshes/body_visual.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.16693350672721863,
+          0.16540201008319855,
+          0.05550002679228783
+        ],
+        "aabb_min": [
+          -0.16693350672721863,
+          -0.16717030107975006,
+          -0.036972325295209885
+        ],
+        "area": 0.2917061431120448,
+        "centroid": [
+          0.0005698807187716916,
+          0.003465068990815139,
+          0.012903338283666735
+        ],
+        "digest": "58aa9ea005614f24efbf9a6a329bebf7858bffec1e18a9613b4f94d62545fbdb",
+        "triangles": 10080
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.6014534958025077,
+        7.227126896243373,
+        15.087121648134712
+      ],
+      "normals": "smoothed",
+      "sha256": "4dbb464e4bae79400efca574fc265e3514b3de0766403854710e5b3e5afb9c07",
+      "smooth_angle": 30.0,
+      "source": "irobot_create_common/irobot_create_description/meshes/body_visual.dae",
+      "source_sha256": "830556f80de9076268e00e5e28dc0a16f1448a3e1bc9b2cbc9c0d198e938fa54"
+    },
+    "irobot_create_common/irobot_create_description/meshes/bumper_visual.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.17725041508674622,
+          0.17038241028785706,
+          0.05470000207424164
+        ],
+        "aabb_min": [
+          0.0018390018958598375,
+          -0.17038241028785706,
+          -0.01601511798799038
+        ],
+        "area": 0.08715717715426324,
+        "centroid": [
+          0.10817381244155916,
+          -1.4147724771510742e-05,
+          0.01742663141810648
+        ],
+        "digest": "b815fea25a14ac9330a401acebc8da628672ea5906a8ffaae2ca741276db38fa",
+        "triangles": 1748
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.6766309448603964,
+        6.184226912500226,
+        11.453370844919048
+      ],
+      "normals": "smoothed",
+      "sha256": "32cea049a42ca5cacb5a6a09903d525da1ac4c0509c53158872ba80840469da5",
+      "smooth_angle": 30.0,
+      "source": "irobot_create_common/irobot_create_description/meshes/bumper_visual.dae",
+      "source_sha256": "40c7689d285caf911d080ee0f225a4c42fa30ad0209078c91f96b3c0c1c08db2"
+    },
+    "irobot_create_common/irobot_create_description/meshes/dock/visual.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.07323037832975388,
+          0.06586741656064987,
+          0.09756218641996384
+        ],
+        "aabb_min": [
+          -0.07351744174957275,
+          -0.06586741656064987,
+          -0.004499970935285091
+        ],
+        "area": 0.21041348507395324,
+        "centroid": [
+          -0.026821629912860714,
+          0.0008463565919134383,
+          0.02839388387174194
+        ],
+        "digest": "759436c6ab6c2b2e9d69db095e2e0d8966138d099c772b0b969d65fc1d399708",
+        "triangles": 56808
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.027794159618460566,
+        12.945468639969377,
+        23.897123609153237
+      ],
+      "normals": "smoothed",
+      "sha256": "0467ff306a46f93b3573fd5e53f826cb6c20511571e783236e62cc9565d3904d",
+      "smooth_angle": 30.0,
+      "source": "irobot_create_common/irobot_create_description/meshes/dock/visual.dae",
+      "source_sha256": "62a49e6237e0491d9d35074b0ce1c3ff0f768f2e89b6f15c066ea9f7d9d6bed9"
+    }
+  },
+  "schema": 2
+}
